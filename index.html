@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yayasan Bina Madura Mandiri</title>
+  <meta name="description" content="Yayasan Bina Madura Mandiri – Membangun Madura yang Berdaya, Mandiri, dan Bermartabat." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#beranda" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 4L36 14V26L20 36L4 26V14L20 4Z" stroke="currentColor" stroke-width="2" fill="none"/>
+            <path d="M20 4L20 36" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+            <path d="M4 14L36 14" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+            <circle cx="20" cy="20" r="5" fill="currentColor" opacity="0.8"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-main">Bina Madura</span>
+          <span class="logo-sub">Mandiri</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#beranda" class="nav-link active">Beranda</a>
+        <a href="#tentang" class="nav-link">Tentang Yayasan</a>
+        <a href="#program" class="nav-link">Program</a>
+        <a href="#galeri" class="nav-link">Galeri</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <span class="icon-sun">&#9728;</span>
+          <span class="icon-moon">&#9789;</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="beranda">
+    <div class="hero-bg">
+      <div class="hero-pattern"></div>
+      <div class="hero-glow glow-1"></div>
+      <div class="hero-glow glow-2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">Yayasan Resmi &middot; Madura, Jawa Timur</div>
+      <h1 class="hero-title">
+        Membangun<br/>
+        <em>Madura</em> yang<br/>
+        Berdaya &amp; Mandiri
+      </h1>
+      <p class="hero-desc">
+        Yayasan Bina Madura Mandiri hadir untuk memberdayakan masyarakat Madura melalui pendidikan, pemberdayaan ekonomi, dan pengembangan sosial budaya yang berkelanjutan.
+      </p>
+      <div class="hero-cta">
+        <a href="#program" class="btn btn-primary">Lihat Program Kami</a>
+        <a href="#tentang" class="btn btn-ghost">Kenali Kami</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-row"><span class="stat-num" data-target="1200">0</span><span class="stat-plus">+</span></div>
+        <span class="stat-label">Penerima Manfaat</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <div class="stat-row"><span class="stat-num" data-target="15">0</span><span class="stat-plus">+</span></div>
+        <span class="stat-label">Program Aktif</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <div class="stat-row"><span class="stat-num" data-target="8">0</span><span class="stat-plus">+</span></div>
+        <span class="stat-label">Tahun Berdiri</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TENTANG ===== -->
+  <section class="tentang" id="tentang">
+    <div class="container">
+      <div class="tentang-grid">
+        <div class="tentang-visual">
+          <div class="visual-card card-main">
+            <div class="vc-icon">&#128332;</div>
+            <div class="vc-text">
+              <strong>Berakar pada Nilai</strong>
+              <span>Budaya &amp; Keislaman Madura</span>
+            </div>
+          </div>
+          <div class="visual-card card-float-1">
+            <div class="vc-icon">&#127806;</div>
+            <div class="vc-text">
+              <strong>Pemberdayaan Lokal</strong>
+              <span>Dari masyarakat, untuk masyarakat</span>
+            </div>
+          </div>
+          <div class="visual-card card-float-2">
+            <div class="vc-icon">&#128218;</div>
+            <div class="vc-text">
+              <strong>Pendidikan Berkualitas</strong>
+              <span>Akses merata untuk semua</span>
+            </div>
+          </div>
+          <div class="tentang-shape"></div>
+        </div>
+
+        <div class="tentang-body">
+          <div class="section-label">Tentang Yayasan</div>
+          <h2 class="section-title">Berdiri untuk Mengabdi kepada Masyarakat Madura</h2>
+          <p class="tentang-text">
+            Yayasan Bina Madura Mandiri didirikan dengan semangat pengabdian tulus kepada masyarakat Pulau Madura. Kami percaya bahwa setiap individu berhak mendapatkan akses pendidikan, ekonomi yang layak, dan kehidupan sosial yang bermartabat.
+          </p>
+          <p class="tentang-text">
+            Dengan pendekatan berbasis komunitas yang berakar kuat pada nilai-nilai budaya dan keislaman lokal, kami membangun program yang relevan, berkelanjutan, dan berdampak nyata bagi ribuan keluarga di seluruh Madura.
+          </p>
+          <div class="visi-misi">
+            <div class="vm-item">
+              <div class="vm-icon">&#127919;</div>
+              <div>
+                <strong>Visi</strong>
+                <p>Mewujudkan masyarakat Madura yang berdaya, mandiri, dan bermartabat dalam bingkai nilai Islam dan budaya lokal.</p>
+              </div>
+            </div>
+            <div class="vm-item">
+              <div class="vm-icon">&#128640;</div>
+              <div>
+                <strong>Misi</strong>
+                <p>Menyelenggarakan program pendidikan, pemberdayaan ekonomi, dan pengembangan sosial yang berkelanjutan dan inklusif.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROGRAM ===== -->
+  <section class="program" id="program">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Program Unggulan</div>
+        <h2 class="section-title">Pilar Program Kami</h2>
+        <p class="section-desc">Kami menghadirkan empat pilar utama yang saling mendukung untuk menciptakan perubahan menyeluruh bagi masyarakat Madura.</p>
+      </div>
+
+      <div class="program-grid">
+
+        <div class="program-card">
+          <div class="pc-header">
+            <div class="pc-icon">&#127891;</div>
+            <div class="pc-badge">Pendidikan</div>
+          </div>
+          <h3>Beasiswa &amp; Pendidikan</h3>
+          <p>Menyediakan beasiswa bagi pelajar berprestasi dari keluarga kurang mampu, serta mendirikan taman baca dan pusat belajar di desa-desa terpencil di Madura.</p>
+          <ul class="pc-list">
+            <li>Beasiswa SD &ndash; Perguruan Tinggi</li>
+            <li>Taman Baca Masyarakat</li>
+            <li>Pelatihan Guru Pesantren</li>
+          </ul>
+          <a href="#kontak" class="pc-link">Pelajari Lebih &rarr;</a>
+        </div>
+
+        <div class="program-card featured">
+          <div class="pc-featured-badge">Unggulan</div>
+          <div class="pc-header">
+            <div class="pc-icon">&#128188;</div>
+            <div class="pc-badge">Ekonomi</div>
+          </div>
+          <h3>Pemberdayaan Ekonomi</h3>
+          <p>Mendampingi UMKM lokal, nelayan, dan petani Madura dengan pelatihan kewirausahaan, akses permodalan, dan pengembangan pasar untuk meningkatkan kesejahteraan.</p>
+          <ul class="pc-list">
+            <li>Pelatihan Kewirausahaan UMKM</li>
+            <li>Koperasi Nelayan &amp; Petani</li>
+            <li>Pendampingan Usaha Mikro</li>
+          </ul>
+          <a href="#kontak" class="pc-link">Pelajari Lebih &rarr;</a>
+        </div>
+
+        <div class="program-card">
+          <div class="pc-header">
+            <div class="pc-icon">&#129309;</div>
+            <div class="pc-badge">Sosial Budaya</div>
+          </div>
+          <h3>Sosial &amp; Budaya</h3>
+          <p>Melestarikan seni budaya Madura, memberdayakan perempuan dan pemuda, serta memperkuat ketahanan sosial komunitas melalui kegiatan gotong royong dan keagamaan.</p>
+          <ul class="pc-list">
+            <li>Pelestarian Seni Budaya Madura</li>
+            <li>Pemberdayaan Perempuan &amp; Pemuda</li>
+            <li>Kegiatan Gotong Royong</li>
+          </ul>
+          <a href="#kontak" class="pc-link">Pelajari Lebih &rarr;</a>
+        </div>
+
+        <div class="program-card">
+          <div class="pc-header">
+            <div class="pc-icon">&#127973;</div>
+            <div class="pc-badge">Kesehatan</div>
+          </div>
+          <h3>Kesehatan Masyarakat</h3>
+          <p>Meningkatkan derajat kesehatan warga Madura melalui posyandu, layanan kesehatan gratis, penyuluhan gizi, dan pemberdayaan kader kesehatan di tingkat desa.</p>
+          <ul class="pc-list">
+            <li>Posyandu &amp; Klinik Gratis</li>
+            <li>Penyuluhan Gizi &amp; Sanitasi</li>
+            <li>Pelatihan Kader Kesehatan</li>
+          </ul>
+          <a href="#kontak" class="pc-link">Pelajari Lebih &rarr;</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALERI ===== -->
+  <section class="galeri" id="galeri">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Galeri Kegiatan</div>
+        <h2 class="section-title">Momen Bersama Masyarakat</h2>
+        <p class="section-desc">Dokumentasi perjalanan dan kegiatan Yayasan Bina Madura Mandiri dalam memberdayakan masyarakat Madura.</p>
+      </div>
+
+      <div class="galeri-filter">
+        <button class="filter-btn active" data-filter="semua">Semua</button>
+        <button class="filter-btn" data-filter="pendidikan">Pendidikan</button>
+        <button class="filter-btn" data-filter="ekonomi">Ekonomi</button>
+        <button class="filter-btn" data-filter="sosial">Sosial &amp; Budaya</button>
+        <button class="filter-btn" data-filter="kesehatan">Kesehatan</button>
+      </div>
+
+      <div class="galeri-grid" id="galeriGrid">
+
+        <div class="galeri-item" data-cat="pendidikan">
+          <div class="gi-inner">
+            <div class="gi-thumb" style="background:linear-gradient(135deg,#f59e0b,#d97706)">
+              <div class="gi-emoji">&#127891;</div>
+            </div>
+            <div class="gi-overlay">
+              <span class="gi-cat">Pendidikan</span>
+              <h4>Penyerahan Beasiswa 2024</h4>
+              <p>120 pelajar menerima beasiswa semester genap tahun akademik 2024</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeri-item" data-cat="ekonomi">
+          <div class="gi-inner">
+            <div class="gi-thumb" style="background:linear-gradient(135deg,#10b981,#059669)">
+              <div class="gi-emoji">&#128188;</div>
+            </div>
+            <div class="gi-overlay">
+              <span class="gi-cat">Ekonomi</span>
+              <h4>Pelatihan UMKM Bangkalan</h4>
+              <p>Workshop kewirausahaan untuk 60 pelaku usaha mikro</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeri-item large" data-cat="sosial">
+          <div class="gi-inner">
+            <div class="gi-thumb" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed)">
+              <div class="gi-emoji">&#127917;</div>
+            </div>
+            <div class="gi-overlay">
+              <span class="gi-cat">Sosial &amp; Budaya</span>
+              <h4>Festival Budaya Madura 2024</h4>
+              <p>Perayaan seni dan budaya Madura yang meriah bersama ribuan warga dari seluruh penjuru pulau</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeri-item" data-cat="kesehatan">
+          <div class="gi-inner">
+            <div class="gi-thumb" style="background:linear-gradient(135deg,#ef4444,#dc2626)">
+              <div class="gi-emoji">&#127973;</div>
+            </div>
+            <div class="gi-overlay">
+              <span class="gi-cat">Kesehatan</span>
+              <h4>Posyandu Balita Gratis</h4>
+              <p>Layanan kesehatan gratis untuk lebih dari 200 balita</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeri-item" data-cat="kesehatan">
+          <div class="gi-inner">
+            <div class="gi-thumb" style="background:linear-gradient(135deg,#f43f5e,#e11d48)">
+              <div class="gi-emoji">&#128138;</div>
+            </div>
+            <div class="gi-overlay">
+              <span class="gi-cat">Kesehatan</span>
+              <h4>Penyuluhan Gizi Ibu &amp; Anak</h4>
+              <p>Edukasi gizi seimbang di 12 desa wilayah Madura</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeri-item large" data-cat="pendidikan">
+          <div class="gi-inner">
+            <div class="gi-thumb" style="background:linear-gradient(135deg,#f97316,#ea580c)">
+              <div class="gi-emoji">&#128218;</div>
+            </div>
+            <div class="gi-overlay">
+              <span class="gi-cat">Pendidikan</span>
+              <h4>Pembukaan Taman Baca Desa</h4>
+              <p>Peresmian 5 taman baca baru di desa-desa terpencil Sumenep dan Pamekasan</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeri-item" data-cat="ekonomi">
+          <div class="gi-inner">
+            <div class="gi-thumb" style="background:linear-gradient(135deg,#06b6d4,#0891b2)">
+              <div class="gi-emoji">&#127907;</div>
+            </div>
+            <div class="gi-overlay">
+              <span class="gi-cat">Ekonomi</span>
+              <h4>Koperasi Nelayan Sampang</h4>
+              <p>Pembentukan dan peresmian koperasi nelayan mandiri</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeri-item" data-cat="sosial">
+          <div class="gi-inner">
+            <div class="gi-thumb" style="background:linear-gradient(135deg,#a78bfa,#8b5cf6)">
+              <div class="gi-emoji">&#129309;</div>
+            </div>
+            <div class="gi-overlay">
+              <span class="gi-cat">Sosial &amp; Budaya</span>
+              <h4>Pelatihan Batik Madura</h4>
+              <p>Pemberdayaan perempuan melalui kerajinan batik tradisional</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&#10005;</button>
+        <div class="lightbox-content" id="lightboxContent"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA STRIP ===== -->
+  <section class="cta-strip">
+    <div class="cta-strip-bg"></div>
+    <div class="container cta-inner">
+      <div class="cta-text">
+        <h2>Bersama Kita Bisa Membawa Perubahan</h2>
+        <p>Bergabunglah sebagai relawan, donatur, atau mitra program. Setiap kontribusi Anda berarti besar bagi masa depan Madura.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="#kontak" class="btn btn-white">Bergabung Sekarang</a>
+        <a href="#program" class="btn btn-outline-white">Lihat Program</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== KONTAK ===== -->
+  <section class="kontak" id="kontak">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Hubungi Kami</div>
+        <h2 class="section-title">Kami Siap Membantu Anda</h2>
+        <p class="section-desc">Punya pertanyaan, ingin berdonasi, atau ingin menjadi mitra? Jangan ragu untuk menghubungi kami.</p>
+      </div>
+
+      <div class="kontak-grid">
+        <div class="kontak-info">
+          <div class="info-item">
+            <div class="info-icon">&#128205;</div>
+            <div>
+              <strong>Alamat</strong>
+              <p>Jl. Raya Bangkalan No. 45, Bangkalan, Madura, Jawa Timur 69116</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">&#128222;</div>
+            <div>
+              <strong>Telepon / WhatsApp</strong>
+              <p>+62 812-3456-7890</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">&#9993;</div>
+            <div>
+              <strong>Email</strong>
+              <p>info@binamaduramandiri.org</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">&#128336;</div>
+            <div>
+              <strong>Jam Operasional</strong>
+              <p>Senin &ndash; Jumat, 08.00 &ndash; 16.00 WIB</p>
+            </div>
+          </div>
+
+          <div class="sosmed">
+            <strong>Ikuti Kami</strong>
+            <div class="sosmed-links">
+              <a href="#" class="sosmed-btn" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+              <a href="#" class="sosmed-btn" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+              <a href="#" class="sosmed-btn" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <form class="kontak-form" id="kontakForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nama">Nama Lengkap</label>
+              <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Alamat Email</label>
+              <input type="email" id="email" name="email" placeholder="email@contoh.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subjek">Keperluan</label>
+            <select id="subjek" name="subjek">
+              <option value="">-- Pilih Keperluan --</option>
+              <option value="informasi">Informasi Program</option>
+              <option value="donasi">Donasi</option>
+              <option value="relawan">Menjadi Relawan</option>
+              <option value="kemitraan">Kemitraan / Kolaborasi</option>
+              <option value="lainnya">Lainnya</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span class="btn-text">Kirim Pesan</span>
+            <span class="btn-icon">&rarr;</span>
+          </button>
+          <div class="form-success" id="formSuccess">
+            &#9989; Pesan Anda telah terkirim! Kami akan segera menghubungi Anda.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#beranda" class="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 4L36 14V26L20 36L4 26V14L20 4Z" stroke="currentColor" stroke-width="2" fill="none"/>
+              <path d="M20 4L20 36" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+              <path d="M4 14L36 14" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+              <circle cx="20" cy="20" r="5" fill="currentColor" opacity="0.8"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-main">Bina Madura</span>
+            <span class="logo-sub">Mandiri</span>
+          </div>
+        </a>
+        <p>Membangun Madura yang berdaya, mandiri, dan bermartabat melalui pendidikan, ekonomi, sosial budaya, dan kesehatan.</p>
+      </div>
+
+      <div class="footer-links">
+        <strong>Navigasi</strong>
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang Yayasan</a>
+        <a href="#program">Program</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+      </div>
+
+      <div class="footer-links">
+        <strong>Program</strong>
+        <a href="#program">Beasiswa Pendidikan</a>
+        <a href="#program">Pemberdayaan Ekonomi</a>
+        <a href="#program">Sosial &amp; Budaya</a>
+        <a href="#program">Kesehatan Masyarakat</a>
+      </div>
+
+      <div class="footer-links">
+        <strong>Kontak</strong>
+        <span>Bangkalan, Madura, Jawa Timur</span>
+        <span>+62 812-3456-7890</span>
+        <span>info@binamaduramandiri.org</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2024 Yayasan Bina Madura Mandiri. Semua hak dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
