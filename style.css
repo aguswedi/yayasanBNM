@@ -1,46 +1,49 @@
-/* =============================================================
-   YAYASAN BINA MADURA MANDIRI — style.css
-   ============================================================= */
 
-/* ===== RESET & BASE ===== */
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-/* ===== CSS VARIABLES ===== */
 :root {
-  --bg:         #FAF8F4;
-  --bg-alt:     #F2EDE4;
+  /* Light theme (default) - hitam-hijau berubah jadi terang hijau pada latar terang */
+  --bg:         #F6FBF8;
+  --bg-alt:     #EDF7EE;
   --bg-card:    #FFFFFF;
-  --fg:         #1A1410;
-  --fg-muted:   #5C4B3A;
-  --fg-subtle:  #9B8678;
-  --border:     #E5DDD4;
-  --accent:     #B5551A;
-  --accent-2:   #D4772B;
-  --accent-3:   #F0A060;
-  --accent-bg:  #FDF0E6;
-  --shadow-sm:  0 2px 8px rgba(26,20,16,.06);
-  --shadow-md:  0 8px 32px rgba(26,20,16,.10);
-  --shadow-lg:  0 20px 60px rgba(26,20,16,.14);
+  --fg:         #062A18;
+  --fg-muted:   #347554;
+  --fg-subtle:  #5EA87A;
+  --border:     rgba(6,42,24,0.06);
+  --accent:     #0EA95F;
+  --accent-2:   #2BD67F;
+  --accent-3:   #9EF0C2;
+  --accent-bg:  rgba(14,169,95,0.06);
+  --shadow-sm:  0 2px 10px rgba(6,42,24,0.06);
+  --shadow-md:  0 8px 36px rgba(6,42,24,0.08);
+  --shadow-lg:  0 20px 80px rgba(6,42,24,0.09);
   --radius:     16px;
   --radius-sm:  8px;
   --transition: 0.3s cubic-bezier(.4,0,.2,1);
 }
 
+/* Dark theme overrides: hitam + hijau gradasi */
 [data-theme="dark"] {
-  --bg:         #110E0A;
-  --bg-alt:     #1C1610;
-  --bg-card:    #231C14;
-  --fg:         #F5EFE6;
-  --fg-muted:   #C4A98A;
-  --fg-subtle:  #7A6250;
-  --border:     #352A1E;
-  --accent:     #E07040;
-  --accent-2:   #D4772B;
-  --accent-3:   #A04820;
-  --accent-bg:  #2A1C10;
-  --shadow-sm:  0 2px 8px rgba(0,0,0,.3);
-  --shadow-md:  0 8px 32px rgba(0,0,0,.4);
-  --shadow-lg:  0 20px 60px rgba(0,0,0,.5);
+  --bg:         #000000;
+  --bg-alt:     #07120a;
+  --bg-card:    #071814;
+  --fg:         #E6FFEF;
+  --fg-muted:   #9BE6B3;
+  --fg-subtle:  #6FBF8F;
+  --border:     rgba(255,255,255,0.04);
+  --accent:     #00E676;
+  --accent-2:   #00C853;
+  --accent-3:   #007F3F;
+  --accent-bg:  rgba(0,230,118,0.06);
+  --shadow-sm:  0 2px 10px rgba(0,0,0,.6);
+  --shadow-md:  0 8px 36px rgba(0,0,0,.65);
+  --shadow-lg:  0 20px 80px rgba(0,0,0,.7);
+}
+.cta-strip-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #e9f8ef 0%, #bff3d3 40%, #2bd67f 70%, #0ea95f 100%);
+}
+[data-theme="dark"] .cta-strip-bg {
+  background: linear-gradient(135deg, #00140b 0%, #002213 30%, #006633 70%, #00c853 100%);
 }
 
 /* ===== GLOBAL ===== */
@@ -990,10 +993,10 @@ body {
 .cta-strip-bg {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, #8B3510 0%, #B5551A 40%, #D4772B 70%, #2D6A4F 100%);
+  background: linear-gradient(135deg, #00140b 0%, #003316 30%, #007f3f 70%, #00e676 100%);
 }
 [data-theme="dark"] .cta-strip-bg {
-  background: linear-gradient(135deg, #5C2008 0%, #8B3510 40%, #A05020 70%, #1A4030 100%);
+  background: linear-gradient(135deg, #00140b 0%, #002213 30%, #006633 70%, #00c853 100%);
 }
 
 .cta-inner {
